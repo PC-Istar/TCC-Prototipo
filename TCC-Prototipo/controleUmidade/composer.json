@@ -1,0 +1,17 @@
+{
+    "name": "admin/controle-umidade",
+    "description": "Sistema de controle de temperatura e umidade",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Admin\\ControleUmidade\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Grupo2"
+        }
+    ],
+    "require": {}
+}
